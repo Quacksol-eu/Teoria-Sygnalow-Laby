@@ -95,15 +95,38 @@ ax8.plot(freqs[freq_mask], Y_fir_fft[freq_mask], 'c-')
 ax8.set_title('8. Widmo: FIR')
 ax8.grid(True)
 
-# 9. Duży wykres porównawczy zajmujący obie kolumny – skupiony na jednym okresie (cyklu serca)
+# 9. Duży wykres porównawczy – jeden okres + czysta sinusoida 50 Hz
 ax_compare = fig.add_subplot(gs[4, :])
 ax_compare.plot(t, x, 'b-', label='Oryginał', alpha=0.8, linewidth=2.0)
-ax_compare.plot(t, y_iir, 'g-', label='IIR lfilter (nieliniowa faza)', alpha=0.8, linewidth=1.5)
-ax_compare.plot(t, y_fir, 'm-', label='FIR lfilter (stałe opóźnienie liniowe)', alpha=0.8, linewidth=1.5)
-ax_compare.set_title('9. Analiza przesunięcia fazowego (Zoom na jeden okres EKG)')
+ax_compare.plot(
+    t, y_iir, 'g-', label='IIR lfilter (nieliniowa faza)', alpha=0.8, linewidth=1.5
+)
+ax_compare.plot(
+    t,
+    y_fir,
+    'm-',
+    label='FIR lfilter (stałe opóźnienie liniowe)',
+    alpha=0.8,
+    linewidth=1.5,
+)
+
+# Dodanie czystej sinusoidy 50 Hz o widocznej, małej amplitudzie (np. 0.08)
+sine_50hz = 0.08 * np.sin(2 * np.pi * 50.0 * t)
+ax_compare.plot(
+    t,
+    sine_50hz,
+    'y--',
+    label='Sinusoida 50 Hz (zakłócenie sieciowe)',
+    alpha=0.9,
+    linewidth=1.5,
+)
+
+ax_compare.set_title(
+    '9. Analiza przesunięcia fazowego + składowa 50 Hz (Zoom na jeden okres)'
+)
 ax_compare.set_xlabel('Czas [s]')
 ax_compare.set_ylabel('Amplituda')
-ax_compare.set_xlim(0.35, 0.8)  # Skupienie widoku na jednym wybranym cyklu
+ax_compare.set_xlim(0.35, 1.1)  # Skupienie widoku na jednym wybranym cyklu
 ax_compare.legend(fontsize=9)
 ax_compare.grid(True)
 
