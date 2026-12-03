@@ -18,6 +18,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | [`EKG.py`](./EKG.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/EKG.py) |
 | [`FIR_Okno_Prostokatne.py`](./FIR_Okno_Prostokatne.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/FIR_Okno_Prostokatne.py) |
 | [`FIR_Rozne_Okna.py`](./FIR_Rozne_Okna.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/FIR_Rozne_Okna.py) |
+| [`Filtrowanie_Docelowych_f.py`](./Filtrowanie_Docelowych_f.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Filtrowanie_Docelowych_f.py) |
 | [`Filtry_IIR.py`](./Filtry_IIR.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Filtry_IIR.py) |
 | [`Fourier_Aprox_Error.py`](./Fourier_Aprox_Error.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Fourier_Aprox_Error.py) |
 | [`Funkcje_Nie_Drichleta.py`](./Funkcje_Nie_Drichleta.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Funkcje_Nie_Drichleta.py) |
