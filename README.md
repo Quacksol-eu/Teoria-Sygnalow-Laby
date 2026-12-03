@@ -16,6 +16,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | [`DTFT.py`](./DTFT.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/DTFT.py) |
 | [`Difference_Equation.py`](./Difference_Equation.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Difference_Equation.py) |
 | [`EKG.py`](./EKG.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/EKG.py) |
+| [`EKG2.py`](./EKG2.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/EKG2.py) |
 | [`FIR_Okno_Prostokatne.py`](./FIR_Okno_Prostokatne.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/FIR_Okno_Prostokatne.py) |
 | [`FIR_Rozne_Okna.py`](./FIR_Rozne_Okna.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/FIR_Rozne_Okna.py) |
 | [`Filtrowanie_Docelowych_f.py`](./Filtrowanie_Docelowych_f.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Filtrowanie_Docelowych_f.py) |
