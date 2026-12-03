@@ -31,14 +31,14 @@ Y_fft = np.abs(np.fft.rfft(y_filtered)) / N_samples * 2
 
 freq_mask = freqs <= 100.0
 
-fig, axes = plt.subplots(4, 1, figsize=(12, 12))
+fig, axes = plt.subplots(5, 1, figsize=(12, 16))
 
 axes[0].plot(t, x_noisy, 'b-')
 axes[0].set_title('Zaszumiony sygnał EKG')
 axes[0].grid(True)
 
 axes[1].plot(t, y_filtered, 'g-')
-axes[1].set_title('Sygnał EKG po filtracji')
+axes[1].set_title('Sygnał EKG po filtracji (iirnotch + lfilter)')
 axes[1].grid(True)
 
 axes[2].plot(freqs[freq_mask], X_fft[freq_mask], 'r-')
@@ -48,6 +48,19 @@ axes[2].grid(True)
 axes[3].plot(freqs[freq_mask], Y_fft[freq_mask], 'm-')
 axes[3].set_title('Widmo po filtracji')
 axes[3].grid(True)
+
+# 5. Wykres: Analiza przesunięcia fazowego + składowa 50 Hz (zoom na QRS)
+zoom_mask = (t >= 0.35) & (t <= 0.55)
+axes[4].plot(t[zoom_mask], x[zoom_mask], 'b-', label='Czysty sygnał (referencja)', alpha=0.8, linewidth=2.0)
+axes[4].plot(t[zoom_mask], y_filtered[zoom_mask], 'g-', label='Po lfilter (przesunięty)', alpha=0.8, linewidth=1.5)
+
+# Dodanie małej, widocznej sinusoidy 50 Hz
+sine_50hz = 0.08 * np.sin(2 * np.pi * f_noise * t[zoom_mask])
+axes[4].plot(t[zoom_mask], sine_50hz, 'y--', label='Sinusoida 50 Hz (zakłócenie)', alpha=0.9, linewidth=1.5)
+
+axes[4].set_title('Analiza przesunięcia fazowego + składowa 50 Hz (zoom na QRS)')
+axes[4].legend(fontsize=9)
+axes[4].grid(True)
 
 plt.tight_layout()
 plt.show()
