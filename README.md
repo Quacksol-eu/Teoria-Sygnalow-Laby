@@ -31,6 +31,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | [`Parks-McClellan.py`](./Parks-McClellan.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Parks-McClellan.py) |
 | [`Resampling1.py`](./Resampling1.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Resampling1.py) |
 | [`Resampling2.py`](./Resampling2.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Resampling2.py) |
+| [`Resampling2_wrong.py`](./Resampling2_wrong.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Resampling2_wrong.py) |
 | [`Rozne_Filtry.py`](./Rozne_Filtry.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Rozne_Filtry.py) |
 | [`Sinusoida-Amp-Modulated.py`](./Sinusoida-Amp-Modulated.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Sinusoida-Amp-Modulated.py) |
 | [`Sinusoida-Freq-Modulated.py`](./Sinusoida-Freq-Modulated.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/python-practice/main/Sinusoida-Freq-Modulated.py) |
