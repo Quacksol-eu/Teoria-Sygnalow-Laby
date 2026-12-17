@@ -33,6 +33,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | [`Odpowiedz_Czestoliowsciowa.py`](./Odpowiedz_Czestoliowsciowa.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/Teoria-Sygnalow-Laby/main/Odpowiedz_Czestoliowsciowa.py) |
 | [`Parks-McClellan.py`](./Parks-McClellan.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/Teoria-Sygnalow-Laby/main/Parks-McClellan.py) |
 | [`Periodogram1.py`](./Periodogram1.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/Teoria-Sygnalow-Laby/main/Periodogram1.py) |
+| [`Periodogram2.py`](./Periodogram2.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/Teoria-Sygnalow-Laby/main/Periodogram2.py) |
 | [`Resampling1.py`](./Resampling1.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/Teoria-Sygnalow-Laby/main/Resampling1.py) |
 | [`Resampling2_wrong.py`](./Resampling2_wrong.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/Teoria-Sygnalow-Laby/main/Resampling2_wrong.py) |
 | [`Resampling2.py`](./Resampling2.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=Quacksol-eu/Teoria-Sygnalow-Laby/main/Resampling2.py) |
