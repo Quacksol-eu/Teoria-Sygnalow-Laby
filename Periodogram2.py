@@ -13,14 +13,14 @@ def periodogram_lab(x, w, Nfft):
   Ik = (1 / (L * U)) * np.abs(X) ** 2
   om = np.arange(Nfft) * (2 * np.pi / Nfft)
 
-  # Widmo jednostronne [0, pi]
+  
   half = Nfft // 2 + 1
   return Ik[:half], om[:half]
 
 
 data = sunspots.load_pandas().data
 x = data['SUNACTIVITY'].values
-x = x - np.mean(x)  # Usunięcie składowej stałej
+x = x - np.mean(x)  
 
 L = len(x)
 Nfft = 4096
